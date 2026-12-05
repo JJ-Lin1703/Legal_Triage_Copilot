@@ -186,7 +186,7 @@ watch(
         </div>
 
         <p class="print-foot">
-          Legal Triage Copilot · 平台过错判断要素清单 · 本清单为学术研究演示，不构成法律意见
+          Legal Triage Copilot · 平台过错判断要素清单 · 本清单为学术研究成果，不构成法律意见
         </p>
       </section>
 

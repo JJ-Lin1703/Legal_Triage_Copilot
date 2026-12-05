@@ -197,11 +197,11 @@ onMounted(() => store.ensureOptions())
       <div class="head-actions no-print">
         <span v-if="!store.report" class="head-tip">
           <AppIcon name="spark" :size="14" />
-          演示数据仅存于本机
+          审查记录自动留存于本机
         </span>
         <button v-if="!store.report" class="btn btn-secondary" :disabled="store.loading" @click="loadSample">
           <AppIcon name="archive" :size="15" />
-          载入首案示例
+          载入首案样本
         </button>
       </div>
     </header>
@@ -647,7 +647,7 @@ onMounted(() => store.ensureOptions())
       <footer class="wizard-foot">
         <span class="foot-note">
           <AppIcon name="shield" :size="13" />
-          数据仅保存在本地浏览器 · 不连接数据库
+          数据留存：本机浏览器
         </span>
         <div class="foot-actions">
           <button v-if="step > 0" type="button" class="btn btn-ghost" @click="previous">

@@ -58,7 +58,7 @@ onMounted(async () => {
               开始智能分诊
               <AppIcon name="arrow-right" :size="16" />
             </RouterLink>
-            <RouterLink to="/knowledge" class="btn btn-secondary">浏览离线知识库</RouterLink>
+            <RouterLink to="/knowledge" class="btn btn-secondary">检索知识库</RouterLink>
           </div>
           <div class="hero-keywords">
             <span v-for="keyword in overview.keywords" :key="keyword"># {{ keyword }}</span>
@@ -66,7 +66,7 @@ onMounted(async () => {
         </div>
 
         <aside class="engine-card">
-          <span class="engine-stamp">DEMO<br />演示</span>
+          <span class="engine-stamp">LTC<br />2027</span>
           <header class="engine-head">
             <span>CASE REVIEW / ENGINE</span>
             <span class="engine-dot"></span>

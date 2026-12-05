@@ -1,7 +1,7 @@
-"""RAG 式离线检索服务。
+"""RAG 式知识检索服务。
 
-演示环境不引入向量数据库，采用「关键词命中 + 字词重合度 + 字段加权」的
-轻量检索方案模拟召回与重排，并返回可直接渲染的引用片段。
+不引入外部向量数据库，采用「关键词命中 + 字词重合度 + 字段加权」的
+轻量检索方案完成召回与重排，并返回可直接渲染的引用片段。
 """
 
 from __future__ import annotations
@@ -204,5 +204,5 @@ def stats() -> dict[str, Any]:
         "counts": counts,
         "categories": CATEGORIES,
         "suggested_queries": SUGGESTED_QUERIES,
-        "engine": "keyword-overlap · in-memory index",
+        "engine": "field-weighted · lexical index",
     }

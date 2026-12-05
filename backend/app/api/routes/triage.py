@@ -1,4 +1,4 @@
-"""智能分诊：选项、示例与审查报告。"""
+"""智能分诊：选项、样本与审查报告。"""
 
 from fastapi import APIRouter
 
@@ -34,7 +34,7 @@ def options() -> ApiResponse[TriageDraftOptions]:
     return ApiResponse(data=data)
 
 
-@router.get("/sample", response_model=ApiResponse[dict], summary="首案示例输入")
+@router.get("/sample", response_model=ApiResponse[dict], summary="首案样本输入")
 def sample() -> ApiResponse[dict]:
     return ApiResponse(
         data={
@@ -69,7 +69,7 @@ def sample() -> ApiResponse[dict]:
                 "prompted": "general",
             },
             "causation": {"foreseeability": "high", "intervening_factor": False},
-            "notes": "示例用于演示四步审查流程，事实要素作简化处理。",
+            "notes": "样本用于呈现四步审查流程，事实要素作简化处理。",
         }
     )
 

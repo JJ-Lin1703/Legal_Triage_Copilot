@@ -60,7 +60,7 @@ const pageIndex = computed(() => (route.meta.index as string) ?? '壹')
 
       <div class="sidebar-foot">
         <span class="status-dot"></span>
-        <span>离线知识库 · 演示模式</span>
+        <span>知识库 · 版本 1.0</span>
         <span class="foot-version">v1.0</span>
       </div>
     </aside>
@@ -88,7 +88,7 @@ const pageIndex = computed(() => (route.meta.index as string) ?? '壹')
           </a>
           <span class="topbar-chip">
             <span class="pulse"></span>
-            DEMO · 无数据库
+            知识库已就绪 · v1.0
           </span>
         </div>
       </header>

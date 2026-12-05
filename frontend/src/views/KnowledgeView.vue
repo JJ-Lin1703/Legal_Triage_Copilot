@@ -86,7 +86,7 @@ onMounted(async () => {
     <!-- 搜索区 -->
     <section class="search-hero">
       <div class="search-inner">
-        <span class="search-kicker">OFFLINE RETRIEVAL · IN-MEMORY INDEX</span>
+        <span class="search-kicker">LEGAL RAG · KNOWLEDGE RETRIEVAL</span>
         <div class="search-bar">
           <AppIcon name="search" :size="19" />
           <input
@@ -201,7 +201,7 @@ onMounted(async () => {
           </ol>
           <div class="aside-foot">
             <span>引擎</span>
-            <code>{{ stats?.engine ?? 'in-memory index' }}</code>
+            <code>{{ stats?.engine ?? 'field-weighted lexical index' }}</code>
           </div>
         </div>
 

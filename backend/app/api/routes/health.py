@@ -18,7 +18,7 @@ def health() -> ApiResponse[dict]:
         data={
             "status": "ok",
             "version": settings.app_version,
-            "demo_mode": settings.demo_mode,
+            "knowledge_base": settings.knowledge_base,
             "timestamp": datetime.now(TZ).isoformat(timespec="seconds"),
         }
     )

@@ -1,7 +1,7 @@
 """静态法学知识数据：三层注意义务模型、技术措施与审查配置。
 
-数据服务于「Legal Triage Copilot」演示：不连接数据库，所有内容以
-结构化常量维护，既可被 API 直接读取，也可作为前端渲染的单一事实来源。
+数据服务于「Legal Triage Copilot」：所有内容以结构化常量维护，
+既可被 API 直接读取，也可作为前端渲染的单一事实来源。
 """
 
 from __future__ import annotations
